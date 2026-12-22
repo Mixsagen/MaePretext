@@ -1,0 +1,2121 @@
+{
+  "version": 1,
+  "selectedProfile": 0,
+  "profiles": [
+    {
+      "name": "Profile 1",
+      "updatedAt": "2026-11-13T20:54:51.179775254",
+      "bindings": [
+        {
+          "name": "keybind.name.CHAT_PEEK",
+          "action": "Chat Peek",
+          "category": "Essential",
+          "categoryName": "Essential",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "keybind.name.INVITE_FRIENDS",
+          "action": "Invite Friends",
+          "category": "Essential",
+          "categoryName": "Essential",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "keybind.name.EMOTE_WHEEL",
+          "action": "Open Emote Wheel",
+          "category": "Essential",
+          "categoryName": "Essential",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "keybind.name.ESSENTIAL_FRIENDS",
+          "action": "Open Friends Gui",
+          "category": "Essential",
+          "categoryName": "Essential",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "keybind.name.MENU_ACCESS",
+          "action": "Open Quick Access Menu",
+          "category": "Essential",
+          "categoryName": "Essential",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "keybind.name.COSMETIC_STUDIO",
+          "action": "Open Wardrobe",
+          "category": "Essential",
+          "categoryName": "Essential",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "keybind.name.EMOTE_SLOT_6",
+          "action": "Play Bottom Left Emote",
+          "category": "Essential",
+          "categoryName": "Essential",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "keybind.name.EMOTE_SLOT_7",
+          "action": "Play Bottom Middle Emote",
+          "category": "Essential",
+          "categoryName": "Essential",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "keybind.name.EMOTE_SLOT_8",
+          "action": "Play Bottom Right Emote",
+          "category": "Essential",
+          "categoryName": "Essential",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "keybind.name.EMOTE_SLOT_4",
+          "action": "Play Middle Left Emote",
+          "category": "Essential",
+          "categoryName": "Essential",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "keybind.name.EMOTE_SLOT_5",
+          "action": "Play Middle Right Emote",
+          "category": "Essential",
+          "categoryName": "Essential",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "keybind.name.EMOTE_SLOT_1",
+          "action": "Play Top Left Emote",
+          "category": "Essential",
+          "categoryName": "Essential",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "keybind.name.EMOTE_SLOT_2",
+          "action": "Play Top Middle Emote",
+          "category": "Essential",
+          "categoryName": "Essential",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "keybind.name.EMOTE_SLOT_3",
+          "action": "Play Top Right Emote",
+          "category": "Essential",
+          "categoryName": "Essential",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "keybind.name.SCREENSHOT_MANAGER",
+          "action": "Screenshot Manager",
+          "category": "Essential",
+          "categoryName": "Essential",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "keybind.name.COSMETICS_VISIBILITY_TOGGLE",
+          "action": "Show/Hide My Cosmetics",
+          "category": "Essential",
+          "categoryName": "Essential",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "keybind.name.ZOOM",
+          "action": "Zoom",
+          "category": "Essential",
+          "categoryName": "Essential",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.shouldersurfing.adjust_camera_down",
+          "action": "Adjust Camera Down",
+          "category": "Shoulder Surfing",
+          "categoryName": "Shoulder Surfing",
+          "key": "key.keyboard.page.down",
+          "defaultKey": "key.keyboard.page.down",
+          "priority": 0
+        },
+        {
+          "name": "key.shouldersurfing.adjust_camera_in",
+          "action": "Adjust Camera In",
+          "category": "Shoulder Surfing",
+          "categoryName": "Shoulder Surfing",
+          "key": "key.keyboard.up",
+          "defaultKey": "key.keyboard.up",
+          "priority": 0
+        },
+        {
+          "name": "key.shouldersurfing.adjust_camera_left",
+          "action": "Adjust Camera Left",
+          "category": "Shoulder Surfing",
+          "categoryName": "Shoulder Surfing",
+          "key": "key.keyboard.left",
+          "defaultKey": "key.keyboard.left",
+          "priority": 0
+        },
+        {
+          "name": "key.shouldersurfing.adjust_camera_out",
+          "action": "Adjust Camera Out",
+          "category": "Shoulder Surfing",
+          "categoryName": "Shoulder Surfing",
+          "key": "key.keyboard.down",
+          "defaultKey": "key.keyboard.down",
+          "priority": 0
+        },
+        {
+          "name": "key.shouldersurfing.adjust_camera_right",
+          "action": "Adjust Camera Right",
+          "category": "Shoulder Surfing",
+          "categoryName": "Shoulder Surfing",
+          "key": "key.keyboard.right",
+          "defaultKey": "key.keyboard.right",
+          "priority": 0
+        },
+        {
+          "name": "key.shouldersurfing.adjust_camera_up",
+          "action": "Adjust Camera Up",
+          "category": "Shoulder Surfing",
+          "categoryName": "Shoulder Surfing",
+          "key": "key.keyboard.page.up",
+          "defaultKey": "key.keyboard.page.up",
+          "priority": 0
+        },
+        {
+          "name": "key.shouldersurfing.enter_first_person",
+          "action": "Enter First Person",
+          "category": "Shoulder Surfing",
+          "categoryName": "Shoulder Surfing",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.shouldersurfing.enter_shoulder_surfing",
+          "action": "Enter Shoulder Surfing",
+          "category": "Shoulder Surfing",
+          "categoryName": "Shoulder Surfing",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.shouldersurfing.enter_third_person_back",
+          "action": "Enter Third Person (Back)",
+          "category": "Shoulder Surfing",
+          "categoryName": "Shoulder Surfing",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.shouldersurfing.enter_third_person_front",
+          "action": "Enter Third Person (Front)",
+          "category": "Shoulder Surfing",
+          "categoryName": "Shoulder Surfing",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.shouldersurfing.free_look",
+          "action": "Free Look",
+          "category": "Shoulder Surfing",
+          "categoryName": "Shoulder Surfing",
+          "key": "key.keyboard.left.alt",
+          "defaultKey": "key.keyboard.left.alt",
+          "priority": 0
+        },
+        {
+          "name": "key.shouldersurfing.swap_shoulder",
+          "action": "Swap Shoulder",
+          "category": "Shoulder Surfing",
+          "categoryName": "Shoulder Surfing",
+          "key": "key.keyboard.u",
+          "defaultKey": "key.keyboard.u",
+          "priority": 0
+        },
+        {
+          "name": "key.shouldersurfing.toggle_camera_coupling",
+          "action": "Toggle Camera Coupling",
+          "category": "Shoulder Surfing",
+          "categoryName": "Shoulder Surfing",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.shouldersurfing.toggle_first_person",
+          "action": "Toggle First Person",
+          "category": "Shoulder Surfing",
+          "categoryName": "Shoulder Surfing",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.shouldersurfing.toggle_third_person_back",
+          "action": "Toggle Third Person (Back)",
+          "category": "Shoulder Surfing",
+          "categoryName": "Shoulder Surfing",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.shouldersurfing.toggle_third_person_front",
+          "action": "Toggle Third Person (Front)",
+          "category": "Shoulder Surfing",
+          "categoryName": "Shoulder Surfing",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.shouldersurfing.toggle_x_offset_presets",
+          "action": "Toggle X-Offset Presets",
+          "category": "Shoulder Surfing",
+          "categoryName": "Shoulder Surfing",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.shouldersurfing.toggle_y_offset_presets",
+          "action": "Toggle Y-Offset Presets",
+          "category": "Shoulder Surfing",
+          "categoryName": "Shoulder Surfing",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.shouldersurfing.toggle_z_offset_presets",
+          "action": "Toggle Z-Offset Presets",
+          "category": "Shoulder Surfing",
+          "categoryName": "Shoulder Surfing",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.map_atlases.decrease_slice",
+          "action": "Decrease selected Slice",
+          "category": "category.map_atlases.minimap",
+          "categoryName": "Map Atlases Keybinds",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.map_atlases.increase_slice",
+          "action": "Increase selected Slice",
+          "category": "category.map_atlases.minimap",
+          "categoryName": "Map Atlases Keybinds",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.map_atlases.open_minimap",
+          "action": "Open Minimap GUI",
+          "category": "category.map_atlases.minimap",
+          "categoryName": "Map Atlases Keybinds",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.map_atlases.place_pin",
+          "action": "Place pin",
+          "category": "category.map_atlases.minimap",
+          "categoryName": "Map Atlases Keybinds",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.map_atlases.zoom_in_minimap",
+          "action": "Zoom in Minimap",
+          "category": "category.map_atlases.minimap",
+          "categoryName": "Map Atlases Keybinds",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.map_atlases.zoom_out_minimap",
+          "action": "Zoom out Minimap",
+          "category": "category.map_atlases.minimap",
+          "categoryName": "Map Atlases Keybinds",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.observable.profile",
+          "action": "Show profiler screen",
+          "category": "category.observable.keybinds",
+          "categoryName": "Observable",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.reliable_remover.emi_delete",
+          "action": "EMI Delete",
+          "category": "category.reliable_remover",
+          "categoryName": "Reliable Remover",
+          "key": "key.keyboard.delete",
+          "defaultKey": "key.keyboard.delete",
+          "priority": 0
+        },
+        {
+          "name": "key.reliable_remover.jei_delete",
+          "action": "JEI Delete",
+          "category": "category.reliable_remover",
+          "categoryName": "Reliable Remover",
+          "key": "key.keyboard.delete",
+          "defaultKey": "key.keyboard.delete",
+          "priority": 0
+        },
+        {
+          "name": "key.spyglass-improvements.use",
+          "action": "Use Spyglass",
+          "category": "category.spyglass-improvements",
+          "categoryName": "Spyglass Improvements",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "iris.keybind.reload",
+          "action": "Reload Shaders",
+          "category": "iris.keybinds",
+          "categoryName": "Iris",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "iris.keybind.shaderPackSelection",
+          "action": "Shaderpack Selection Screen",
+          "category": "iris.keybinds",
+          "categoryName": "Iris",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "iris.keybind.toggleShaders",
+          "action": "Toggle Shaders",
+          "category": "iris.keybinds",
+          "categoryName": "Iris",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "iris.keybind.wireframe",
+          "action": "Wireframe (SP only)",
+          "category": "iris.keybinds",
+          "categoryName": "Iris",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.cheatOneItem",
+          "action": "Cheat One Item",
+          "category": "jei.key.category.cheat.mode",
+          "categoryName": "JEI (Cheat Mode)",
+          "key": "key.mouse.left",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.cheatOneItem2",
+          "action": "Cheat One Item (Alternate)",
+          "category": "jei.key.category.cheat.mode",
+          "categoryName": "JEI (Cheat Mode)",
+          "key": "key.mouse.right",
+          "defaultKey": "key.mouse.right",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.cheatOneItemToInventory",
+          "action": "Cheat One Item to Inventory",
+          "category": "jei.key.category.cheat.mode",
+          "categoryName": "JEI (Cheat Mode)",
+          "key": "key.mouse.right",
+          "defaultKey": "key.mouse.right",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.cheatItemStack",
+          "action": "Cheat One Stack",
+          "category": "jei.key.category.cheat.mode",
+          "categoryName": "JEI (Cheat Mode)",
+          "key": "key.mouse.left",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.cheatItemStack2",
+          "action": "Cheat One Stack (Alternate)",
+          "category": "jei.key.category.cheat.mode",
+          "categoryName": "JEI (Cheat Mode)",
+          "key": "key.mouse.middle",
+          "defaultKey": "key.mouse.middle",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.cheatItemStackToInventory",
+          "action": "Cheat One Stack to Inventory",
+          "category": "jei.key.category.cheat.mode",
+          "categoryName": "JEI (Cheat Mode)",
+          "key": "key.mouse.left",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.toggleCheatMode",
+          "action": "Toggle Cheat Mode",
+          "category": "jei.key.category.cheat.mode",
+          "categoryName": "JEI (Cheat Mode)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.copy.recipe.id",
+          "action": "Copy Recipe ID to Clipboard",
+          "category": "jei.key.category.dev.tools",
+          "categoryName": "JEI (Dev Tools)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.toggleHideIngredient",
+          "action": "Hide Ingredient",
+          "category": "jei.key.category.edit.mode",
+          "categoryName": "JEI (Edit Mode)",
+          "key": "key.mouse.left",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.toggleWildcardHideIngredient",
+          "action": "Hide Ingredient (With Wildcard)",
+          "category": "jei.key.category.edit.mode",
+          "categoryName": "JEI (Edit Mode)",
+          "key": "key.mouse.right",
+          "defaultKey": "key.mouse.right",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.toggleEditMode",
+          "action": "Toggle Hide Ingredients Mode",
+          "category": "jei.key.category.edit.mode",
+          "categoryName": "JEI (Edit Mode)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.toggleCheatModeConfigButton",
+          "action": "Toggle Cheat Mode",
+          "category": "jei.key.category.hover.config.button",
+          "categoryName": "JEI (Hovering With Mouse Over Config Button)",
+          "key": "key.mouse.left",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.toggleHideIngredientsWhenNotSearching",
+          "action": "Toggle Hide Ingredients When Not Searching",
+          "category": "jei.key.category.hover.config.button",
+          "categoryName": "JEI (Hovering With Mouse Over Config Button)",
+          "key": "key.mouse.right",
+          "defaultKey": "key.mouse.right",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.bookmark",
+          "action": "Add/Remove Bookmark",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI (Hovering With Mouse)",
+          "key": "key.keyboard.a",
+          "defaultKey": "key.keyboard.a",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.maxTransferRecipeBookmark",
+          "action": "Craft Bookmarked Recipe (Many)",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI (Hovering With Mouse)",
+          "key": "key.mouse.left",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.transferRecipeBookmark",
+          "action": "Craft Bookmarked Recipe (One)",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI (Hovering With Mouse)",
+          "key": "key.mouse.left",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.quickMove",
+          "action": "Quick Move Ghost Item",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI (Hovering With Mouse)",
+          "key": "key.mouse.left",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.shareToChat",
+          "action": "Share Item to Chat",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI (Hovering With Mouse)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.showRecipe",
+          "action": "Show Recipe for Hovered Ingredient",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI (Hovering With Mouse)",
+          "key": "key.keyboard.r",
+          "defaultKey": "key.keyboard.r",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.showRecipe2",
+          "action": "Show Recipe for Hovered Ingredient (Alternate)",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI (Hovering With Mouse)",
+          "key": "key.mouse.left",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.showUses",
+          "action": "Show Uses for Hovered Ingredient",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI (Hovering With Mouse)",
+          "key": "key.keyboard.u",
+          "defaultKey": "key.keyboard.u",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.showUses2",
+          "action": "Show Uses for Hovered Ingredient (Alternate)",
+          "category": "jei.key.category.mouse.hover",
+          "categoryName": "JEI (Hovering With Mouse)",
+          "key": "key.mouse.right",
+          "defaultKey": "key.mouse.right",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.nextPage",
+          "action": "Next Page",
+          "category": "jei.key.category.overlays",
+          "categoryName": "JEI (Overlays)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.previousPage",
+          "action": "Previous Page",
+          "category": "jei.key.category.overlays",
+          "categoryName": "JEI (Overlays)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.focusSearch",
+          "action": "Select Search Bar",
+          "category": "jei.key.category.overlays",
+          "categoryName": "JEI (Overlays)",
+          "key": "key.keyboard.f",
+          "defaultKey": "key.keyboard.f",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.toggleBookmarkOverlay",
+          "action": "Show/Hide Bookmarked Ingredients",
+          "category": "jei.key.category.overlays",
+          "categoryName": "JEI (Overlays)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.toggleOverlay",
+          "action": "Show/Hide JEI Overlays",
+          "category": "jei.key.category.overlays",
+          "categoryName": "JEI (Overlays)",
+          "key": "key.keyboard.o",
+          "defaultKey": "key.keyboard.o",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.closeRecipeGui",
+          "action": "Close Recipes GUI",
+          "category": "jei.key.category.recipe.gui",
+          "categoryName": "JEI (Recipes)",
+          "key": "key.keyboard.escape",
+          "defaultKey": "key.keyboard.escape",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.maxTransferRecipeGui",
+          "action": "Craft Hovered Recipe (Many)",
+          "category": "jei.key.category.recipe.gui",
+          "categoryName": "JEI (Recipes)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.transferRecipeGui",
+          "action": "Craft Hovered Recipe (One)",
+          "category": "jei.key.category.recipe.gui",
+          "categoryName": "JEI (Recipes)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.recipeForward",
+          "action": "Next Recipe",
+          "category": "jei.key.category.recipe.gui",
+          "categoryName": "JEI (Recipes)",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.nextCategory",
+          "action": "Next Recipe Category",
+          "category": "jei.key.category.recipe.gui",
+          "categoryName": "JEI (Recipes)",
+          "key": "key.keyboard.page.down",
+          "defaultKey": "key.keyboard.page.down",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.nextRecipePage",
+          "action": "Next Recipe Page",
+          "category": "jei.key.category.recipe.gui",
+          "categoryName": "JEI (Recipes)",
+          "key": "key.keyboard.page.down",
+          "defaultKey": "key.keyboard.page.down",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.pauseRecipeCycling",
+          "action": "Pause Recipe Ingredient Cycling",
+          "category": "jei.key.category.recipe.gui",
+          "categoryName": "JEI (Recipes)",
+          "key": "key.keyboard.left.shift",
+          "defaultKey": "key.keyboard.left.shift",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.recipeBack",
+          "action": "Previous Recipe",
+          "category": "jei.key.category.recipe.gui",
+          "categoryName": "JEI (Recipes)",
+          "key": "key.keyboard.backspace",
+          "defaultKey": "key.keyboard.backspace",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.previousCategory",
+          "action": "Previous Recipe Category",
+          "category": "jei.key.category.recipe.gui",
+          "categoryName": "JEI (Recipes)",
+          "key": "key.keyboard.page.up",
+          "defaultKey": "key.keyboard.page.up",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.previousRecipePage",
+          "action": "Previous Recipe Page",
+          "category": "jei.key.category.recipe.gui",
+          "categoryName": "JEI (Recipes)",
+          "key": "key.keyboard.page.up",
+          "defaultKey": "key.keyboard.page.up",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.clearSearchBar",
+          "action": "Clear Search Filter",
+          "category": "jei.key.category.search",
+          "categoryName": "JEI (Search Filter)",
+          "key": "key.mouse.right",
+          "defaultKey": "key.mouse.right",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.nextSearch",
+          "action": "Next Search",
+          "category": "jei.key.category.search",
+          "categoryName": "JEI (Search Filter)",
+          "key": "key.keyboard.down",
+          "defaultKey": "key.keyboard.down",
+          "priority": 0
+        },
+        {
+          "name": "key.jei.previousSearch",
+          "action": "Previous Search",
+          "category": "jei.key.category.search",
+          "categoryName": "JEI (Search Filter)",
+          "key": "key.keyboard.up",
+          "defaultKey": "key.keyboard.up",
+          "priority": 0
+        },
+        {
+          "name": "key.astikorcartsredux.action",
+          "action": "Attach/Detach Cart",
+          "category": "key.categories.astikorcartsredux",
+          "categoryName": "AstikorCartsRedux",
+          "key": "key.keyboard.r",
+          "defaultKey": "key.keyboard.r",
+          "priority": 0
+        },
+        {
+          "name": "key.astikorcartsredux.slow",
+          "action": "Toggle Slow",
+          "category": "key.categories.astikorcartsredux",
+          "categoryName": "AstikorCartsRedux",
+          "key": "key.keyboard.z",
+          "defaultKey": "key.keyboard.z",
+          "priority": 0
+        },
+        {
+          "name": "key.clienttweaks.mineSingleBlock",
+          "action": "Mine Single Block",
+          "category": "key.categories.clienttweaks",
+          "categoryName": "Client Tweaks",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.clienttweaks.disableStepAssist",
+          "action": "Toggle Disable Step Assist",
+          "category": "key.categories.clienttweaks",
+          "categoryName": "Client Tweaks",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.clienttweaks.hideHands",
+          "action": "Toggle Hide Hands",
+          "category": "key.categories.clienttweaks",
+          "categoryName": "Client Tweaks",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.clienttweaks.hideOffhandItem",
+          "action": "Toggle Hide Offhand Item",
+          "category": "key.categories.clienttweaks",
+          "categoryName": "Client Tweaks",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.clienttweaks.disableLogStripping",
+          "action": "Toggle Log Stripping",
+          "category": "key.categories.clienttweaks",
+          "categoryName": "Client Tweaks",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.configured.open_mod_list",
+          "action": "Open Mod List",
+          "category": "key.categories.configured",
+          "categoryName": "Configured",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.craftingtweaks.balance",
+          "action": "Balance Grid",
+          "category": "key.categories.craftingtweaks",
+          "categoryName": "Crafting Tweaks",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.craftingtweaks.clear",
+          "action": "Clear Grid",
+          "category": "key.categories.craftingtweaks",
+          "categoryName": "Crafting Tweaks",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.craftingtweaks.compress_all",
+          "action": "Compress All",
+          "category": "key.categories.craftingtweaks",
+          "categoryName": "Crafting Tweaks",
+          "key": "key.keyboard.k",
+          "defaultKey": "key.keyboard.k",
+          "priority": 0
+        },
+        {
+          "name": "key.craftingtweaks.compress_one",
+          "action": "Compress Item",
+          "category": "key.categories.craftingtweaks",
+          "categoryName": "Crafting Tweaks",
+          "key": "key.keyboard.k",
+          "defaultKey": "key.keyboard.k",
+          "priority": 0
+        },
+        {
+          "name": "key.craftingtweaks.compress_stack",
+          "action": "Compress Stack",
+          "category": "key.categories.craftingtweaks",
+          "categoryName": "Crafting Tweaks",
+          "key": "key.keyboard.k",
+          "defaultKey": "key.keyboard.k",
+          "priority": 0
+        },
+        {
+          "name": "key.craftingtweaks.decompress_all",
+          "action": "Decompress All",
+          "category": "key.categories.craftingtweaks",
+          "categoryName": "Crafting Tweaks",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.craftingtweaks.decompress_one",
+          "action": "Decompress Item",
+          "category": "key.categories.craftingtweaks",
+          "categoryName": "Crafting Tweaks",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.craftingtweaks.decompress_stack",
+          "action": "Decompress Stack",
+          "category": "key.categories.craftingtweaks",
+          "categoryName": "Crafting Tweaks",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.craftingtweaks.force_clear",
+          "action": "Force Clear Grid",
+          "category": "key.categories.craftingtweaks",
+          "categoryName": "Crafting Tweaks",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.craftingtweaks.refill_last",
+          "action": "Refill Last",
+          "category": "key.categories.craftingtweaks",
+          "categoryName": "Crafting Tweaks",
+          "key": "key.keyboard.tab",
+          "defaultKey": "key.keyboard.tab",
+          "priority": 0
+        },
+        {
+          "name": "key.craftingtweaks.refill_last_stack",
+          "action": "Refill Last Stack",
+          "category": "key.categories.craftingtweaks",
+          "categoryName": "Crafting Tweaks",
+          "key": "key.keyboard.tab",
+          "defaultKey": "key.keyboard.tab",
+          "priority": 0
+        },
+        {
+          "name": "key.craftingtweaks.rotate",
+          "action": "Rotate Grid",
+          "category": "key.categories.craftingtweaks",
+          "categoryName": "Crafting Tweaks",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.craftingtweaks.rotate_counter_clockwise",
+          "action": "Rotate Grid (CCW)",
+          "category": "key.categories.craftingtweaks",
+          "categoryName": "Crafting Tweaks",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.craftingtweaks.spread",
+          "action": "Spread Grid",
+          "category": "key.categories.craftingtweaks",
+          "categoryName": "Crafting Tweaks",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.craftingtweaks.transfer_stack",
+          "action": "Transfer to Crafting Grid",
+          "category": "key.categories.craftingtweaks",
+          "categoryName": "Crafting Tweaks",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.loadToolbarActivator",
+          "action": "Load Hotbar Activator",
+          "category": "key.categories.creative",
+          "categoryName": "󰁢 Creative Mode 󰁱§r",
+          "key": "key.keyboard.x",
+          "defaultKey": "key.keyboard.x",
+          "priority": 0
+        },
+        {
+          "name": "key.saveToolbarActivator",
+          "action": "Save Hotbar Activator",
+          "category": "key.categories.creative",
+          "categoryName": "󰁢 Creative Mode 󰁱§r",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.dungeonconfig.open",
+          "action": "Open Dungeon Configs",
+          "category": "key.categories.dungeonconfig",
+          "categoryName": "Dungeon Config",
+          "key": "key.keyboard.k",
+          "defaultKey": "key.keyboard.k",
+          "priority": 0
+        },
+        {
+          "name": "key.attack",
+          "action": "Attack/Destroy",
+          "category": "key.categories.gameplay",
+          "categoryName": "󰁰 Gameplay 󰁱§r",
+          "key": "key.mouse.left",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.pickItem",
+          "action": "Pick Block",
+          "category": "key.categories.gameplay",
+          "categoryName": "󰁰 Gameplay 󰁱§r",
+          "key": "key.mouse.middle",
+          "defaultKey": "key.mouse.middle",
+          "priority": 0
+        },
+        {
+          "name": "key.use",
+          "action": "Use Item/Place Block",
+          "category": "key.categories.gameplay",
+          "categoryName": "󰁰 Gameplay 󰁱§r",
+          "key": "key.mouse.right",
+          "defaultKey": "key.mouse.right",
+          "priority": 0
+        },
+        {
+          "name": "key.insanesurvivaloverhaul.toggle_shulker_auto_pickup",
+          "action": "Toggle Shulker Box Auto Pickup",
+          "category": "key.categories.insanesurvivaloverhaul",
+          "categoryName": "Insane\u0027s Survival Overhaul",
+          "key": "key.keyboard.s",
+          "defaultKey": "key.keyboard.s",
+          "priority": 0
+        },
+        {
+          "name": "key.drop",
+          "action": "Drop Selected Item",
+          "category": "key.categories.inventory",
+          "categoryName": "󰁴 Inventory 󰁱§r",
+          "key": "key.keyboard.q",
+          "defaultKey": "key.keyboard.q",
+          "priority": 0
+        },
+        {
+          "name": "key.hotbar.1",
+          "action": "Hotbar Slot 1",
+          "category": "key.categories.inventory",
+          "categoryName": "󰁴 Inventory 󰁱§r",
+          "key": "key.keyboard.1",
+          "defaultKey": "key.keyboard.1",
+          "priority": 0
+        },
+        {
+          "name": "key.hotbar.2",
+          "action": "Hotbar Slot 2",
+          "category": "key.categories.inventory",
+          "categoryName": "󰁴 Inventory 󰁱§r",
+          "key": "key.keyboard.2",
+          "defaultKey": "key.keyboard.2",
+          "priority": 0
+        },
+        {
+          "name": "key.hotbar.3",
+          "action": "Hotbar Slot 3",
+          "category": "key.categories.inventory",
+          "categoryName": "󰁴 Inventory 󰁱§r",
+          "key": "key.keyboard.3",
+          "defaultKey": "key.keyboard.3",
+          "priority": 0
+        },
+        {
+          "name": "key.hotbar.4",
+          "action": "Hotbar Slot 4",
+          "category": "key.categories.inventory",
+          "categoryName": "󰁴 Inventory 󰁱§r",
+          "key": "key.keyboard.4",
+          "defaultKey": "key.keyboard.4",
+          "priority": 0
+        },
+        {
+          "name": "key.hotbar.5",
+          "action": "Hotbar Slot 5",
+          "category": "key.categories.inventory",
+          "categoryName": "󰁴 Inventory 󰁱§r",
+          "key": "key.keyboard.5",
+          "defaultKey": "key.keyboard.5",
+          "priority": 0
+        },
+        {
+          "name": "key.hotbar.6",
+          "action": "Hotbar Slot 6",
+          "category": "key.categories.inventory",
+          "categoryName": "󰁴 Inventory 󰁱§r",
+          "key": "key.keyboard.6",
+          "defaultKey": "key.keyboard.6",
+          "priority": 0
+        },
+        {
+          "name": "key.hotbar.7",
+          "action": "Hotbar Slot 7",
+          "category": "key.categories.inventory",
+          "categoryName": "󰁴 Inventory 󰁱§r",
+          "key": "key.keyboard.7",
+          "defaultKey": "key.keyboard.7",
+          "priority": 0
+        },
+        {
+          "name": "key.hotbar.8",
+          "action": "Hotbar Slot 8",
+          "category": "key.categories.inventory",
+          "categoryName": "󰁴 Inventory 󰁱§r",
+          "key": "key.keyboard.8",
+          "defaultKey": "key.keyboard.8",
+          "priority": 0
+        },
+        {
+          "name": "key.hotbar.9",
+          "action": "Hotbar Slot 9",
+          "category": "key.categories.inventory",
+          "categoryName": "󰁴 Inventory 󰁱§r",
+          "key": "key.keyboard.9",
+          "defaultKey": "key.keyboard.9",
+          "priority": 0
+        },
+        {
+          "name": "key.inventory",
+          "action": "Open/Close Inventory",
+          "category": "key.categories.inventory",
+          "categoryName": "󰁴 Inventory 󰁱§r",
+          "key": "key.keyboard.e",
+          "defaultKey": "key.keyboard.e",
+          "priority": 0
+        },
+        {
+          "name": "key.swapOffhand",
+          "action": "Swap Item With Off Hand",
+          "category": "key.categories.inventory",
+          "categoryName": "󰁴 Inventory 󰁱§r",
+          "key": "key.keyboard.f",
+          "defaultKey": "key.keyboard.f",
+          "priority": 0
+        },
+        {
+          "name": "key.advancements",
+          "action": "Advancements",
+          "category": "key.categories.misc",
+          "categoryName": "󰁷 Miscellaneous 󰁱§r",
+          "key": "key.keyboard.l",
+          "defaultKey": "key.keyboard.l",
+          "priority": 0
+        },
+        {
+          "name": "key.dynamic_fps.toggle_disabled",
+          "action": "Disable Dynamic FPS (Toggle)",
+          "category": "key.categories.misc",
+          "categoryName": "󰁷 Miscellaneous 󰁱§r",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.fancytoasts.config_menu",
+          "action": "Fancy Toasts menu",
+          "category": "key.categories.misc",
+          "categoryName": "󰁷 Miscellaneous 󰁱§r",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.dynamic_fps.toggle_forced",
+          "action": "Force Unfocused Mode (Toggle)",
+          "category": "key.categories.misc",
+          "categoryName": "󰁷 Miscellaneous 󰁱§r",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.spectatorOutlines",
+          "action": "Highlight Players (Spectators)",
+          "category": "key.categories.misc",
+          "categoryName": "󰁷 Miscellaneous 󰁱§r",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.presencefootsteps.settings",
+          "action": "Open Settings",
+          "category": "key.categories.misc",
+          "categoryName": "󰁷 Miscellaneous 󰁱§r",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.screenshot",
+          "action": "Take Screenshot",
+          "category": "key.categories.misc",
+          "categoryName": "󰁷 Miscellaneous 󰁱§r",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.smoothCamera",
+          "action": "Toggle Cinematic Camera",
+          "category": "key.categories.misc",
+          "categoryName": "󰁷 Miscellaneous 󰁱§r",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "lambdynlights.key.toggle_fps_dynamic_lighting",
+          "action": "Toggle First-Person Lighting",
+          "category": "key.categories.misc",
+          "categoryName": "󰁷 Miscellaneous 󰁱§r",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.fullscreen",
+          "action": "Toggle Fullscreen",
+          "category": "key.categories.misc",
+          "categoryName": "󰁷 Miscellaneous 󰁱§r",
+          "key": "key.keyboard.f11",
+          "defaultKey": "key.keyboard.f11",
+          "priority": 0
+        },
+        {
+          "name": "key.togglePerspective",
+          "action": "Toggle Perspective",
+          "category": "key.categories.misc",
+          "categoryName": "󰁷 Miscellaneous 󰁱§r",
+          "key": "key.keyboard.f5",
+          "defaultKey": "key.keyboard.f5",
+          "priority": 0
+        },
+        {
+          "name": "key.jump",
+          "action": "Jump",
+          "category": "key.categories.movement",
+          "categoryName": "󰁱 Movement 󰁱§r",
+          "key": "key.keyboard.space",
+          "defaultKey": "key.keyboard.space",
+          "priority": 0
+        },
+        {
+          "name": "key.sneak",
+          "action": "Sneak",
+          "category": "key.categories.movement",
+          "categoryName": "󰁱 Movement 󰁱§r",
+          "key": "key.keyboard.left.shift",
+          "defaultKey": "key.keyboard.left.shift",
+          "priority": 0
+        },
+        {
+          "name": "key.sprint",
+          "action": "Sprint",
+          "category": "key.categories.movement",
+          "categoryName": "󰁱 Movement 󰁱§r",
+          "key": "key.keyboard.left.control",
+          "defaultKey": "key.keyboard.left.control",
+          "priority": 0
+        },
+        {
+          "name": "key.left",
+          "action": "Strafe Left",
+          "category": "key.categories.movement",
+          "categoryName": "󰁱 Movement 󰁱§r",
+          "key": "key.keyboard.a",
+          "defaultKey": "key.keyboard.a",
+          "priority": 0
+        },
+        {
+          "name": "key.right",
+          "action": "Strafe Right",
+          "category": "key.categories.movement",
+          "categoryName": "󰁱 Movement 󰁱§r",
+          "key": "key.keyboard.d",
+          "defaultKey": "key.keyboard.d",
+          "priority": 0
+        },
+        {
+          "name": "key.back",
+          "action": "Walk Backwards",
+          "category": "key.categories.movement",
+          "categoryName": "󰁱 Movement 󰁱§r",
+          "key": "key.keyboard.s",
+          "defaultKey": "key.keyboard.s",
+          "priority": 0
+        },
+        {
+          "name": "key.forward",
+          "action": "Walk Forwards",
+          "category": "key.categories.movement",
+          "categoryName": "󰁱 Movement 󰁱§r",
+          "key": "key.keyboard.w",
+          "defaultKey": "key.keyboard.w",
+          "priority": 0
+        },
+        {
+          "name": "key.playerlist",
+          "action": "List Players",
+          "category": "key.categories.multiplayer",
+          "categoryName": "󰀁 Multiplayer 󰁱§r",
+          "key": "key.keyboard.tab",
+          "defaultKey": "key.keyboard.tab",
+          "priority": 0
+        },
+        {
+          "name": "key.chat",
+          "action": "Open Chat",
+          "category": "key.categories.multiplayer",
+          "categoryName": "󰀁 Multiplayer 󰁱§r",
+          "key": "key.keyboard.t",
+          "defaultKey": "key.keyboard.t",
+          "priority": 0
+        },
+        {
+          "name": "key.command",
+          "action": "Open Command",
+          "category": "key.categories.multiplayer",
+          "categoryName": "󰀁 Multiplayer 󰁱§r",
+          "key": "key.keyboard.slash",
+          "defaultKey": "key.keyboard.slash",
+          "priority": 0
+        },
+        {
+          "name": "key.socialInteractions",
+          "action": "Social Interactions Screen",
+          "category": "key.categories.multiplayer",
+          "categoryName": "󰀁 Multiplayer 󰁱§r",
+          "key": "key.keyboard.p",
+          "defaultKey": "key.keyboard.p",
+          "priority": 0
+        },
+        {
+          "name": "key.newvisualkeybing.open_viewer",
+          "action": "Open keybind viewer",
+          "category": "key.categories.newvisualkeybing",
+          "categoryName": "New Visual Keybing",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.k",
+          "priority": 0
+        },
+        {
+          "name": "placebo.toggleTrails",
+          "action": "Toggle Supporter Trails",
+          "category": "key.categories.placebo",
+          "categoryName": "Placebo",
+          "key": "key.keyboard.keypad.9",
+          "defaultKey": "key.keyboard.keypad.9",
+          "priority": 0
+        },
+        {
+          "name": "placebo.toggleWings",
+          "action": "Toggle Supporter Wings",
+          "category": "key.categories.placebo",
+          "categoryName": "Placebo",
+          "key": "key.keyboard.keypad.8",
+          "defaultKey": "key.keyboard.keypad.8",
+          "priority": 0
+        },
+        {
+          "name": "key.punchy.inspect",
+          "action": "Inspect",
+          "category": "key.categories.punchy.tuning",
+          "categoryName": "Punchy!",
+          "key": "key.keyboard.i",
+          "defaultKey": "key.keyboard.i",
+          "priority": 0
+        },
+        {
+          "name": "key.punchy.open_main_menu",
+          "action": "Open Punchy Menu",
+          "category": "key.categories.punchy.tuning",
+          "categoryName": "Punchy!",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.punchy.triggerable.punchy_sword_inspect_old",
+          "action": "Sword Inspect Classic",
+          "category": "key.categories.punchy.tuning",
+          "categoryName": "Punchy!",
+          "key": "key.keyboard.j",
+          "defaultKey": "key.keyboard.j",
+          "priority": 0
+        },
+        {
+          "name": "key.punchy.triggerable.punchy_sword_inspect_rework",
+          "action": "Sword inspect — reworked",
+          "category": "key.categories.punchy.tuning",
+          "categoryName": "Punchy!",
+          "key": "key.keyboard.g",
+          "defaultKey": "key.keyboard.g",
+          "priority": 0
+        },
+        {
+          "name": "key.punchy.triggerable.sword_inspect_old",
+          "action": "sword_inspect_old",
+          "category": "key.categories.punchy.tuning",
+          "categoryName": "Punchy!",
+          "key": "key.keyboard.j",
+          "defaultKey": "key.keyboard.j",
+          "priority": 0
+        },
+        {
+          "name": "key.punchy.triggerable.sword_inspect_rework",
+          "action": "sword_inspect_rework",
+          "category": "key.categories.punchy.tuning",
+          "categoryName": "Punchy!",
+          "key": "key.keyboard.g",
+          "defaultKey": "key.keyboard.g",
+          "priority": 0
+        },
+        {
+          "name": "key.soundattract.toggle_awareness_hud",
+          "action": "Toggle awareness HUD",
+          "category": "key.categories.soundattract",
+          "categoryName": "Sound Attract",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.stardew_fishing.minigame_button",
+          "action": "Fishing Minigame Input",
+          "category": "key.categories.stardew_fishing",
+          "categoryName": "Stardew Fishing",
+          "key": "key.mouse.left",
+          "defaultKey": "key.mouse.left",
+          "priority": 0
+        },
+        {
+          "name": "key.trashslot.delete_all",
+          "action": "Delete All Items of Type",
+          "category": "key.categories.trashslot",
+          "categoryName": "TrashSlot",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.trashslot.delete",
+          "action": "Delete Item",
+          "category": "key.categories.trashslot",
+          "categoryName": "TrashSlot",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.trashslot.toggle_lock",
+          "action": "Lock/Unlock TrashSlot",
+          "category": "key.categories.trashslot",
+          "categoryName": "TrashSlot",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.trashslot.toggle",
+          "action": "Show/Hide TrashSlot",
+          "category": "key.categories.trashslot",
+          "categoryName": "TrashSlot",
+          "key": "key.keyboard.t",
+          "defaultKey": "key.keyboard.t",
+          "priority": 0
+        },
+        {
+          "name": "key.voice_chat_adjust_volumes",
+          "action": "Adjust Volumes",
+          "category": "key.categories.voicechat",
+          "categoryName": "Voice Chat",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.disable_voice_chat",
+          "action": "Disable Voice Chat",
+          "category": "key.categories.voicechat",
+          "categoryName": "Voice Chat",
+          "key": "key.keyboard.n",
+          "defaultKey": "key.keyboard.n",
+          "priority": 0
+        },
+        {
+          "name": "key.voice_chat_group",
+          "action": "Group Management",
+          "category": "key.categories.voicechat",
+          "categoryName": "Voice Chat",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.hide_icons",
+          "action": "Hide Voice Chat Icons",
+          "category": "key.categories.voicechat",
+          "categoryName": "Voice Chat",
+          "key": "key.keyboard.h",
+          "defaultKey": "key.keyboard.h",
+          "priority": 0
+        },
+        {
+          "name": "key.mute_microphone",
+          "action": "Mute Microphone",
+          "category": "key.categories.voicechat",
+          "categoryName": "Voice Chat",
+          "key": "key.keyboard.m",
+          "defaultKey": "key.keyboard.m",
+          "priority": 0
+        },
+        {
+          "name": "key.push_to_talk",
+          "action": "Push to Talk",
+          "category": "key.categories.voicechat",
+          "categoryName": "Voice Chat",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.voice_chat_toggle_recording",
+          "action": "Toggle Recording",
+          "category": "key.categories.voicechat",
+          "categoryName": "Voice Chat",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.voice_chat",
+          "action": "Voice Chat Menu",
+          "category": "key.categories.voicechat",
+          "categoryName": "Voice Chat",
+          "key": "key.keyboard.v",
+          "defaultKey": "key.keyboard.v",
+          "priority": 0
+        },
+        {
+          "name": "key.voice_chat_settings",
+          "action": "Voice Chat Settings",
+          "category": "key.categories.voicechat",
+          "categoryName": "Voice Chat",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.whisper",
+          "action": "Whisper",
+          "category": "key.categories.voicechat",
+          "categoryName": "Voice Chat",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.immersiveoverlays.settings",
+          "action": "Open Config",
+          "category": "key.category.immersiveoverlays.keybinds",
+          "categoryName": "Immersive Overlays",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.immersiveoverlays.toggle",
+          "action": "Toggle Overlays",
+          "category": "key.category.immersiveoverlays.keybinds",
+          "categoryName": "Immersive Overlays",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.livinghorizons.settings",
+          "action": "Open Living Horizons Settings",
+          "category": "key.category.livinghorizons.main",
+          "categoryName": "Living Horizons",
+          "key": "key.keyboard.k",
+          "defaultKey": "key.keyboard.k",
+          "priority": 0
+        },
+        {
+          "name": "key.livinghorizons.toggle",
+          "action": "Turn Living Horizons On/Off",
+          "category": "key.category.livinghorizons.main",
+          "categoryName": "Living Horizons",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.wayfarer.locator_bar",
+          "action": "Show Locator Bar",
+          "category": "key.category.wayfarer.main",
+          "categoryName": "Wayfarer",
+          "key": "key.keyboard.tab",
+          "defaultKey": "key.keyboard.tab",
+          "priority": 0
+        },
+        {
+          "name": "key.curios.open.desc",
+          "action": "Open/Close Curios Inventory",
+          "category": "key.curios.category",
+          "categoryName": "Curios",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.modernfix.config",
+          "action": "Open config screen",
+          "category": "key.modernfix",
+          "categoryName": "ModernFix",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.scholar.export_book",
+          "action": "Export Book",
+          "category": "key.scholar.categories.scholar",
+          "categoryName": "Scholar",
+          "key": "key.keyboard.f7",
+          "defaultKey": "key.keyboard.f7",
+          "priority": 0
+        },
+        {
+          "name": "key.scholar.import_book",
+          "action": "Import Book",
+          "category": "key.scholar.categories.scholar",
+          "categoryName": "Scholar",
+          "key": "key.keyboard.f6",
+          "defaultKey": "key.keyboard.f6",
+          "priority": 0
+        },
+        {
+          "name": "key.scholar.insert_empty_page_left",
+          "action": "Insert Empty Page Left",
+          "category": "key.scholar.categories.scholar",
+          "categoryName": "Scholar",
+          "key": "key.keyboard.insert",
+          "defaultKey": "key.keyboard.insert",
+          "priority": 0
+        },
+        {
+          "name": "key.scholar.insert_empty_page_right",
+          "action": "Insert Empty Page Right",
+          "category": "key.scholar.categories.scholar",
+          "categoryName": "Scholar",
+          "key": "key.keyboard.insert",
+          "defaultKey": "key.keyboard.insert",
+          "priority": 0
+        },
+        {
+          "name": "key.scholar.remove_page_left",
+          "action": "Remove Page Left",
+          "category": "key.scholar.categories.scholar",
+          "categoryName": "Scholar",
+          "key": "key.keyboard.delete",
+          "defaultKey": "key.keyboard.delete",
+          "priority": 0
+        },
+        {
+          "name": "key.scholar.remove_page_right",
+          "action": "Remove Page Right",
+          "category": "key.scholar.categories.scholar",
+          "categoryName": "Scholar",
+          "key": "key.keyboard.delete",
+          "defaultKey": "key.keyboard.delete",
+          "priority": 0
+        },
+        {
+          "name": "key.scholar.toggle_book_tools",
+          "action": "Toggle Extra Tools",
+          "category": "key.scholar.categories.scholar",
+          "categoryName": "Scholar",
+          "key": "key.keyboard.f1",
+          "defaultKey": "key.keyboard.f1",
+          "priority": 0
+        },
+        {
+          "name": "key.toastcontrol.clear",
+          "action": "Clear Active Toasts",
+          "category": "key.toastcontrol.category",
+          "categoryName": "Toast Control",
+          "key": "key.keyboard.j",
+          "defaultKey": "key.keyboard.j",
+          "priority": 0
+        },
+        {
+          "name": "key.jade.narrate",
+          "action": "Narrate",
+          "category": "modmenu.nameTranslation.jade",
+          "categoryName": "Jade",
+          "key": "key.keyboard.keypad.5",
+          "defaultKey": "key.keyboard.keypad.5",
+          "priority": 0
+        },
+        {
+          "name": "key.jade.config",
+          "action": "Open Config",
+          "category": "modmenu.nameTranslation.jade",
+          "categoryName": "Jade",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "key.jade.show_details",
+          "action": "Show Details",
+          "category": "modmenu.nameTranslation.jade",
+          "categoryName": "Jade",
+          "key": "key.keyboard.left.shift",
+          "defaultKey": "key.keyboard.left.shift",
+          "priority": 0
+        },
+        {
+          "name": "key.jade.show_overlay",
+          "action": "Show Overlay",
+          "category": "modmenu.nameTranslation.jade",
+          "categoryName": "Jade",
+          "key": "key.mouse.5",
+          "defaultKey": "key.keyboard.keypad.1",
+          "priority": 0
+        },
+        {
+          "name": "key.jade.show_recipes",
+          "action": "Show Recipes",
+          "category": "modmenu.nameTranslation.jade",
+          "categoryName": "Jade",
+          "key": "key.keyboard.keypad.3",
+          "defaultKey": "key.keyboard.keypad.3",
+          "priority": 0
+        },
+        {
+          "name": "key.jade.show_uses",
+          "action": "Show Uses",
+          "category": "modmenu.nameTranslation.jade",
+          "categoryName": "Jade",
+          "key": "key.keyboard.keypad.4",
+          "defaultKey": "key.keyboard.keypad.4",
+          "priority": 0
+        },
+        {
+          "name": "key.jade.toggle_liquid",
+          "action": "Toggle Fluid",
+          "category": "modmenu.nameTranslation.jade",
+          "categoryName": "Jade",
+          "key": "key.keyboard.keypad.2",
+          "defaultKey": "key.keyboard.keypad.2",
+          "priority": 0
+        },
+        {
+          "name": "quark.emote.cheer",
+          "action": "Cheer",
+          "category": "quark.gui.keygroup.emote",
+          "categoryName": "Quark Emotes",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "quark.emote.clap",
+          "action": "Clap",
+          "category": "quark.gui.keygroup.emote",
+          "categoryName": "Quark Emotes",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "quark.keybind.patreon_emote.dab",
+          "action": "Dab (Patreon)",
+          "category": "quark.gui.keygroup.emote",
+          "categoryName": "Quark Emotes",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "quark.keybind.patreon_emote.dance",
+          "action": "Dance (Patreon)",
+          "category": "quark.gui.keygroup.emote",
+          "categoryName": "Quark Emotes",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "quark.keybind.patreon_emote.exorcist",
+          "action": "Exorcist (Patreon)",
+          "category": "quark.gui.keygroup.emote",
+          "categoryName": "Quark Emotes",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "quark.emote.facepalm",
+          "action": "Facepalm",
+          "category": "quark.gui.keygroup.emote",
+          "categoryName": "Quark Emotes",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "quark.emote.headbang",
+          "action": "Headbang",
+          "category": "quark.gui.keygroup.emote",
+          "categoryName": "Quark Emotes",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "quark.keybind.patreon_emote.jet",
+          "action": "Jet (Patreon)",
+          "category": "quark.gui.keygroup.emote",
+          "categoryName": "Quark Emotes",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "quark.emote.no",
+          "action": "No",
+          "category": "quark.gui.keygroup.emote",
+          "categoryName": "Quark Emotes",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "quark.emote.point",
+          "action": "Point",
+          "category": "quark.gui.keygroup.emote",
+          "categoryName": "Quark Emotes",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "quark.emote.salute",
+          "action": "Salute",
+          "category": "quark.gui.keygroup.emote",
+          "categoryName": "Quark Emotes",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "quark.emote.shrug",
+          "action": "Shrug",
+          "category": "quark.gui.keygroup.emote",
+          "categoryName": "Quark Emotes",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "quark.keybind.patreon_emote.tpose",
+          "action": "T-Pose (Patreon)",
+          "category": "quark.gui.keygroup.emote",
+          "categoryName": "Quark Emotes",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "quark.emote.think",
+          "action": "Think",
+          "category": "quark.gui.keygroup.emote",
+          "categoryName": "Quark Emotes",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "quark.emote.wave",
+          "action": "Wave",
+          "category": "quark.gui.keygroup.emote",
+          "categoryName": "Quark Emotes",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "quark.emote.weep",
+          "action": "Weep",
+          "category": "quark.gui.keygroup.emote",
+          "categoryName": "Quark Emotes",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "quark.emote.yes",
+          "action": "Yes",
+          "category": "quark.gui.keygroup.emote",
+          "categoryName": "Quark Emotes",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "quark.keybind.patreon_emote.zombie",
+          "action": "Zombie (Patreon)",
+          "category": "quark.gui.keygroup.emote",
+          "categoryName": "Quark Emotes",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "quark.keybind.transfer_extract",
+          "action": "Extract Items",
+          "category": "quark.gui.keygroup.inv",
+          "categoryName": "Quark Inventory",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "quark.keybind.transfer_insert",
+          "action": "Insert Items",
+          "category": "quark.gui.keygroup.inv",
+          "categoryName": "Quark Inventory",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "quark.keybind.shift_lock",
+          "action": "Shift Lock",
+          "category": "quark.gui.keygroup.inv",
+          "categoryName": "Quark Inventory",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "quark.keybind.sort_player",
+          "action": "Sort Player Inventory",
+          "category": "quark.gui.keygroup.inv",
+          "categoryName": "Quark Inventory",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "quark.keybind.sort_container",
+          "action": "Sort Target Inventory",
+          "category": "quark.gui.keygroup.inv",
+          "categoryName": "Quark Inventory",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "quark.keybind.back",
+          "action": "Back",
+          "category": "quark.gui.keygroup.misc",
+          "categoryName": "Quark Misc",
+          "key": "key.mouse.4",
+          "defaultKey": "key.mouse.4",
+          "priority": 0
+        },
+        {
+          "name": "quark.keybind.camera_mode",
+          "action": "Camera Mode",
+          "category": "quark.gui.keygroup.misc",
+          "categoryName": "Quark Misc",
+          "key": "key.keyboard.f12",
+          "defaultKey": "key.keyboard.f12",
+          "priority": 0
+        },
+        {
+          "name": "quark.keybind.change_hotbar",
+          "action": "Hotbar Swapper",
+          "category": "quark.gui.keygroup.misc",
+          "categoryName": "Quark Misc",
+          "key": "key.keyboard.tab",
+          "defaultKey": "key.keyboard.tab",
+          "priority": 0
+        },
+        {
+          "name": "quark.keybind.narrator_full_readout",
+          "action": "Narrator Full Readout",
+          "category": "quark.gui.keygroup.misc",
+          "categoryName": "Quark Misc",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "quark.keybind.narrator_readout",
+          "action": "Narrator Readout",
+          "category": "quark.gui.keygroup.misc",
+          "categoryName": "Quark Misc",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "quark.keybind.lock_rotation",
+          "action": "Rotation Lock",
+          "category": "quark.gui.keygroup.misc",
+          "categoryName": "Quark Misc",
+          "key": "key.keyboard.k",
+          "defaultKey": "key.keyboard.k",
+          "priority": 0
+        },
+        {
+          "name": "quark.keybind.variant_selector",
+          "action": "Variant Selector",
+          "category": "quark.gui.keygroup.misc",
+          "categoryName": "Quark Misc",
+          "key": "key.keyboard.r",
+          "defaultKey": "key.keyboard.r",
+          "priority": 0
+        },
+        {
+          "name": "quark.keybind.autorun",
+          "action": "Walk Automatically",
+          "category": "quark.gui.keygroup.misc",
+          "categoryName": "Quark Misc",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        },
+        {
+          "name": "supplementaries.keybind.quiver",
+          "action": "Quiver",
+          "category": "supplementaries.gui.controls",
+          "categoryName": "Supplementaries",
+          "key": "key.keyboard.v",
+          "defaultKey": "key.keyboard.v",
+          "priority": 0
+        },
+        {
+          "name": "key.entityculling.toggle",
+          "action": "Debug toggle culling",
+          "category": "text.entityculling.title",
+          "categoryName": "EntityCulling",
+          "key": "key.keyboard.unknown",
+          "defaultKey": "key.keyboard.unknown",
+          "priority": 0
+        }
+      ],
+      "combos": []
+    }
+  ],
+  "priorities": {},
+  "conflictIgnored": []
+}
