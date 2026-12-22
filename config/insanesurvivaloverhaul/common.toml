@@ -1,0 +1,331 @@
+"Enable Combat" = true
+"Enable Death" = true
+"Enable Farming" = true
+"Enable Hunger & Health" = true
+"Enable Items" = true
+"Enable Mining" = true
+"Enable Misc" = true
+"Enable Mobs" = true
+"Enable Movement" = true
+"Enable Sleep" = true
+"Enable World" = true
+"Enable Respawn" = true
+
+[Misc]
+	#Resource and data packs
+	"Enable Packs" = true
+	#Data packs of Potions and Effects.
+	"Enable Potions and effects" = true
+	#Enables a data pack that changes fireworks recipes:
+	#* Firework Rockets recipes output 5 instead of 3
+	#* Firework Stars recipe outputs 2 instead of 1
+	#* Firework Stars can be added to already crafted Firework Rockets
+	"Enable Fireworks" = true
+	#Data packs of the Beacon.
+	"Enable Beacon" = true
+
+	#Resource and data packs
+	[Misc.Packs]
+		#If true, no integrated data pack will be loaded
+		"Disable all data packs" = false
+		#If true a data pack will be enabled that disables villages, pillagers outpost and mansions generation.
+		"Disable long noses structures" = true
+		#If true a data pack will be enabled that makes furnaces require copper. Copper ingots can be obtained from raw copper on campfires.
+		"Copper furnace" = true
+		#Changes vanilla torch recipes.
+		#* Torches can be only made on Campfires early on in the game
+		#* With shears you can make 4 torches out of coal
+		#* With Fire Charges you can make more of them later in the game without needing grass.
+		"Hardcore torches" = true
+		#Minor changes:
+		#* Cakes now drop when broken and not eaten
+		#* Clay balls can be crafted from blocks
+		#* Leads and Sticky Pistons can also be made with Honey
+		#* Iron Doors can be blasted back to Iron Ingots
+		#* Dispensers can be made from droppers
+		#* Levers and glass can now be broken faster with pickaxes, cactus with hoes
+		#* Chains are easier to craft with just nuggets
+		#* Wool can be crafted back to strings
+		#* Carpets, Bricks, Banners, Targets and Tnt recipes now outputs more
+		#* Tnt recipe now also accepts paper instead of sand
+		#* Moss carpets can be crafted back to moss blocks
+		#* Logs smelt 4 items instead of 1.5 when used as furnace fuel
+		#* Dried Kelp Blocks smelt 16 items instead of 20 when used as furnace fuel
+		#* Lava smelts 256 items instead of 100
+		"Misc tweaks" = true
+		#Makes redstone components require redstone in their recipe (e.g. Levers, pressure plates, etc).
+		"Actual redstone components" = true
+		#Lowers the giant mushrooms generated in a Roofed forests forests as well as removes the non-dark oak trees
+		"Dark forest vegetation" = true
+		#If true, a data pack will be enabled that makes End Cities more common.
+		"Increase end cities" = true
+		#Reworks Prismarine, Dark Prismarine and Sea Lantern recipes to no longer need Prismarine Shards/Crystals:
+		#* Prismarine is now made with Copper and Calcite
+		#* Dark Prismarine is made easier, out of Prismarine blocks instead of shards
+		#* Sea Lantern is now made out of Prismarine and Glowstone Dust
+		#Guardians no longer drop Prismarine Shards/Crystals (they drop Wet Sponge and (Cooked) Cod instead), Elder Guardians roll the fishing loot table instead, and Sea Lanterns always drop themselves when broken.
+		#Any leftover Prismarine Shard drop from other sources is replaced with 40% as many Turtle Scutes, and any leftover Prismarine Crystals drop is replaced with 40% as many Nautilus Shells.
+		"Prismarine rework" = true
+		#Makes saplings no longer drop from trees. Instead, you can craft them from leaves and shears
+		"Craftable saplings" = true
+		#If true, a data pack will be enabled that changes animal loot (reduced food drops) and adds livestock data that slows down growing, breeding, egg laying, etc.
+		Livestock = true
+
+	#Data packs of Potions and Effects.
+	[Misc."Potions and effects"]
+		#Enables a data pack that increases potions stack sizes
+		"Potion stack size" = true
+
+	#Data packs of the Beacon.
+	[Misc.Beacon]
+		#Enables a data pack that makes the vanilla Beacon recipe give the Insane's Survival Overhaul Beacon
+		"Better beacon data pack" = true
+
+[Death]
+	#Enables the data pack of Death Max Health Penalty.
+	"Enable Death max health penalty" = true
+
+[Items]
+	#Data packs of Stack Sizes.
+	"Enable Stack sizes" = false
+	#Data and resource packs that disable stone tools crafting and make copper ore minable with wooden pickaxe.
+	"Enable Stone tools gone" = true
+	#Basically backports copper equipment from latest MC versions.
+	"Enable Copper equipment" = true
+	#Data and resource packs of Shulker Boxes.
+	"Enable Shulker boxes" = false
+	#Lowers copper drops.
+	"Enable Scarce copper" = true
+	#Adds the Potion of Recall: when its effect ends, players and their pets are sent back to the player's respawn point. Brewed by adding a Wither Rose to a Potion of Regeneration II, then an Echo Shard.
+	"Enable Recall Potion" = true
+
+	#Data packs of Stack Sizes.
+	[Items."Stack sizes"]
+		#Enables a data pack that increases item stacks of Horse Armors, Minecarts and Saddles
+		"Data pack" = true
+
+	#Data and resource packs that disable stone tools crafting and make copper ore minable with wooden pickaxe.
+	[Items."Stone tools gone"]
+		"Data pack" = true
+
+	#Data and resource packs of Shulker Boxes.
+	[Items."Shulker boxes"]
+		#Enables a data pack that changes Shulker Boxes recipe to use cloth (or leather if the Cloth feature is disabled) and chests instead of shulker shells, and shulkers will drop Shulker Boxes directly instead of shells.
+		"Early game shulker boxes" = true
+		#Enables a resource pack that renames Shulker Boxes to Sack
+		"Rename shulker box to sack" = true
+
+[Farming]
+	#Data packs of Bone Meal.
+	"Enable Bone meal" = true
+	#Data packs of Plants Growth.
+	"Enable Plants growth" = true
+	#Data packs of Crops.
+	"Enable Crops" = true
+
+	#Data packs of Bone Meal.
+	[Farming."Bone meal"]
+		#Makes Cave Vines, Saplings, Sweet Berry Bushes and Crops requiring more bone meal. Makes rotten flesh compostable. Makes crafting Bones yield less Bone Meal and Bone Blocks cheaper.
+		"Data pack" = true
+
+	#Data packs of Plants Growth.
+	[Farming."Plants growth"]
+		#If true, a data pack is enabled that changes the growth of plants based off various factors, such as sunlight and biome
+		"Data pack" = true
+
+	#Data packs of Crops.
+	[Farming.Crops]
+		#Makes potatoes and carrots not plantable and also enables a data pack that makes the following changes:
+		#* Makes all vanilla crops drop only one seed (and makes carrots and potatoes drop the new seed item)
+		#* Makes crops hard to break, requiring an hoe as correct tool
+		#* Makes melon seeds and pumpkin seeds harder to obtain
+		#* Removes carrots and potato drops from zombies
+		#* Removes wheat seeds from tall grass
+		#* Makes wild crops generate in the world
+		"Data pack" = true
+
+[Mining]
+	#Change, through data packs, some blocks properties, from hardness to explosion resistance to speed and jump factors to bone meal chance to fail.
+	"Enable Block definition" = true
+	#Data packs for materials and ores.
+	"Enable Materials and ores" = true
+	#Enables a Data Pack that generates large ore veins underground. On the surface you can find ore rocks indicating a huge vein below.
+	"Enable Big ore veins" = true
+	#Data and resource packs of Anvil Crafting.
+	"Enable Anvil crafting" = true
+	#Enables the data pack with the Blast Furnace recycling recipes.
+	"Enable Recycling" = true
+
+	#Change, through data packs, some blocks properties, from hardness to explosion resistance to speed and jump factors to bone meal chance to fail.
+	[Mining."Block definition"]
+		#Enables the built-in block definitions data pack, which changes the following:
+		#Makes Ancient Debris, Ender Chests, Obsidian, powder snow, spawners, wooden trapdoors easier to break.
+		#Budding Amethyst, Leaves, Netherrack, nylium harder to break.
+		#Makes Ores harder to break.
+		#Makes Copper, Gold, Iron ores, Amethyst clusters drop xp. Sculk Catalyst and Spawners drop moar xp.
+		"Data pack" = true
+
+	#Data packs for materials and ores.
+	[Mining."Materials and ores"]
+		#Enables a data pack that removes the vanilla feature of discarding ores if exposed to air. This applies to: coal, diamonds, gold and lapis
+		"Ore generation overhaul" = true
+		#Enables a data pack with the following changes:
+		#* Stone (Broken with a non Silk-Touch tool) can drop Iron Nuggets
+		#* Silverfish can drop Iron Nuggets
+		"Farmable iron data pack" = false
+		#Enables the following changes to vanilla data pack:
+		#* Smelting Raw Copper and Raw Iron takes 2x time
+		#* Blasting raw minerals takes 1x time
+		#* Blasting ores now takes 2x time but yields 2x materials from minerals (2x the normal drops without Fortune), and yields 3x raw minerals for iron, gold and copper
+		#* You can no longer smelt anything other than Raw Copper and Raw Iron. A Blast Furnace is required
+		#* Heavily increased experience from smelting ores
+		#
+		"Ore smelting" = true
+
+	#Data and resource packs of Anvil Crafting.
+	[Mining."Anvil crafting"]
+		#Enables a data pack that replaces vanilla metal equipment recipes requiring an anvil
+		"Metal equipment in anvil" = true
+
+[Sleep]
+	#Adds Cloth and enables a Data Pack that integrates it:
+	#* Makes zombies drop cloth instead of rotten flesh
+	#* Beds require Cloth to be crafted
+	#* Bundles can be made with Cloth
+	#* Chainmail armor is made craftable with Cloth and chains
+	#* Adds advancements for this feature and moves vanilla beds advancements to cloth advancement
+	"Enable Cloth" = true
+
+[Mobs]
+	#Data packs of Spawning.
+	"Enable Spawning" = true
+	#Data and resource packs for mobs loot.
+	"Enable Misc mobs" = true
+
+	#Data packs of Spawning.
+	[Mobs.Spawning]
+		#Enables a data pack that makes Guardians spawn in deep oceans. These guardians have much less health compared to monument guardians and are smaller.
+		"Guardians in deep oceans" = true
+
+	#Data and resource packs for mobs loot.
+	[Mobs."Misc mobs"]
+		#Reworks the loot tables of several mobs (blaze, cave spider, creeper, enderman, ghast, magma cube, phantom, piglin brute, pillager, skeleton, slime, spider, stray, witch, wither skeleton, zombified piglin), gives bogged extra drops (glowstone dust, mushrooms), makes snow golems drop their carved pumpkin on death if they still have it, and makes mobs drop reduced loot if not killed by a player
+		"Loot changes" = true
+		#If true, renames Heart of the Sea to Divine Fragment and retextures it accordingly
+		"Rename heart of the sea to divine fragment" = true
+
+[Movement]
+	#Data packs of Minecarts.
+	"Enable Minecarts" = true
+	#Data packs of Better Climbable.
+	"Enable Better climbable" = true
+
+	#Data packs of Minecarts.
+	[Movement.Minecarts]
+		#If true, enables a data pack that makes rails cheaper and adds recipes for new rail. Also adds a global loot modifier that replaces vanilla rails with golden powered rails
+		"Data pack" = true
+
+	#Data packs of Better Climbable.
+	[Movement."Better climbable"]
+		#If true, a data pack will be enabled that will make players take damage when falling on climbable blocks.
+		"Fall damage on climbable" = true
+
+[World]
+	#Data packs of Spawners.
+	"Enable Spawners" = true
+	#Data packs of Berries.
+	"Enable Berries" = true
+	#Data packs of Nether.
+	"Enable Nether" = true
+	#Data packs of Coal & Fire.
+	"Enable Coal fire" = true
+
+	#Data packs of Nether.
+	[World.Nether]
+		#Enables a data pack that makes the nether 128 blocks high instead of 256, effectively disabling the "Nether Roof" and reduces the 8 block ratio between nether and other dimensions to 2. This will break if another mod changes the nether dimension
+		"Disable Nether Roof and reduce block ratio" = false
+
+	#Data packs of Spawners.
+	[World.Spawners]
+
+		[World.Spawners.Empowered]
+			#If true, spawners will generate in an empowered state. When empowered, will generate mobs really fast for a while and then will disable. This is not compatible with disable spawners.
+			Enabled = true
+
+	#Data packs of Berries.
+	[World.Berries]
+		#	Makes sweet berries not plantable, requiring seeds, and also enables a data pack that makes the following changes:
+		#	* Makes sweet berry bushes drop seeds
+		#	* Makes sweet berry patches rarer
+		#	* Makes sweet berry patches have less plants and plants will not be all grown up
+		#
+		"Data pack" = true
+
+	#Data packs of Coal & Fire.
+	[World."Coal fire"]
+		#If enabled, a data pack will be enabled that:
+		#* Removes the Charcoal recipe from smelting
+		#* Makes Coal Ore require an Iron Pickaxe or better to mine
+		#* Replaces Flint and Steel in the overworld with firestarter
+		#* Changes flint and steel recipe to require blaze powder
+		"No charcoal smelting and iron coal" = true
+
+["Hunger & Health"]
+	#Data packs of Foods & Drinks.
+	"Enable Food drinks" = true
+
+	#Data packs of Foods & Drinks.
+	["Hunger & Health"."Food drinks"]
+		#Enables a data pack that makes food no longer smeltable in furnaces and changes smokers recipe to require soul sand.
+		#This also enables a change to the smelt_item_function in loot tables to use smoker recipes instead of furnaces (otherwise, mobs wouldn't drop cooked food). Might have unintended side effects.
+		"No furnace food and smoker recipe" = true
+		#Enables a data pack that rebalances some foods and makes raw foods poisonous. Also allows mushroom stews to be crafted with any mushroom and removes golden apples.
+		"Food changes" = true
+
+[Combat]
+	#Data packs that rework armor, tools and weapons.
+	"Enable Misc combat" = true
+	#Data packs of Snowballs.
+	"Enable Snowballs" = true
+	#Data packs of Critical Rework.
+	"Enable Critical rework" = true
+	#Data packs of Piercing Damage.
+	"Enable Piercing damage" = true
+	#Data packs of Sweep Overhaul.
+	"Enable Sweep overhaul" = true
+
+	#Data packs that rework armor, tools and weapons.
+	[Combat."Misc combat"]
+		#Enables a data pack that reworks armor.
+		"Armor rework data pack" = true
+		#Enables a data pack that reworks tools and weapons.
+		"Tools and weapons data pack" = true
+
+	#Data packs of Snowballs.
+	[Combat.Snowballs]
+		#Enables a data pack that increases snowballs stack size to 64
+		"Snowball stack size" = true
+
+	#Data packs of Piercing Damage.
+	[Combat."Piercing damage"]
+		#Enables a data pack that adds the Armor Piercer enchantment (max level V). Each level grants bonus Piercing Damage scaled by the weapon's Attack Damage (see armorPiercerDamagePerAttackDamage). It's incompatible with other damage enchantments (Sharpness, Smite, Bane of Arthropods, Impaling, Density, Breach, Critical).
+		"Armor piercer enchantment data pack" = true
+
+	#Data packs of Critical Rework.
+	[Combat."Critical rework"]
+		#Enables a data pack that adds the Critical enchantment (max level V). Each level increases critical chance by 10% and critical damage by 5%. It's incompatible with other damage enchantments (Sharpness, Smite, Bane of Arthropods, Impaling, Density, Breach).
+		"Critical enchantment data pack" = true
+
+	#Data packs of Sweep Overhaul.
+	[Combat."Sweep overhaul"]
+		#Enables a data pack that removes the Sweeping Edge enchantment and (if Rune Enchanting is installed) the Sweeping Edge rune
+		"Data pack" = true
+
+[Respawn]
+	#Data packs of Echo Pillar.
+	"Enable Echo pillar" = false
+
+	#Data packs of Echo Pillar.
+	[Respawn."Echo pillar"]
+		#Data pack that makes Echo Pillars generate in the world
+		"Echo pillars" = true

@@ -1,0 +1,105 @@
+[
+        {
+        "mob": "minecraft:zombie",
+        "damagemultiply": 1.5,
+        "when": "onjoin",
+        "mincount": 30,
+        "result": "deny"
+    },
+            {
+        "mob": "minecraft:skeleton",
+        "damagemultiply": 1.5,
+        "when": "onjoin",
+        "mincount": 30,
+        "result": "deny"
+    },
+            {
+        "mob": "minecraft:enderman",
+        "damagemultiply": 1.5,
+        "when": "onjoin",
+        "mincount": 30,
+        "result": "deny"
+    },
+      {
+        "mob": "minecraft:bat",
+        "mincount": 5,
+        "result": "deny"
+      },
+		{
+        "mob": "minecraft:creeper",
+        "mincount": 30,
+        "result": "deny"
+      },
+		{
+        "mob": "minecraft:spider",
+        "mincount": 30,
+        "result": "deny"
+      },
+		{
+        "mob": "minecraft:cave_spider",
+        "mincount": 15,
+        "result": "deny"
+      },
+		{
+        "mob": "creeperoverhaul:cave_creeper",
+        "mincount": 15,
+        "result": "deny"
+	  },
+		{
+        "mob": "minecraft:drowned",
+        "mincount": 15,
+        "result": "deny"
+      },
+		{
+        "mob": "creeperoverhaul:dripstone_creeper",
+        "mincount": 15,
+        "result": "deny"
+      },
+    {
+        "mob": "minecraft:vindicator",
+        "damagemultiply": 0.75,
+        "when": "onjoin"
+    },
+    {
+        "mob": "minecraft:iron_golem",
+        "damagemultiply": 1.85,
+        "when": "onjoin"
+    },
+    {
+        "mob": "minecraft:horse",
+        "mincount": 15,
+        "result": "deny"
+    },
+    {
+        "mob": "minecraft:squid",
+        "mincount": 30,
+        "result": "deny"
+    },
+    {
+        "mob": "minecraft:parrot",
+        "mincount": 15,
+        "result": "deny"
+    },
+    {
+        "mob": "minecraft:pig",
+        "mincount": 100,
+        "result": "deny"
+    },
+    {
+        "mob": "minecraft:cow",
+        "mincount": 100,
+        "result": "deny"
+    },
+    {
+        "mob": "minecraft:sheep",
+        "mincount": 100,
+        "result": "deny"
+    },
+    {
+        "mob": "minecraft:chicken",
+        "mincount": 100,
+        "result": "deny"
+    }
+]
+
+
