@@ -1,0 +1,7 @@
+#The default difficulty selected for newly created worlds.
+#Allowed Values: PEACEFUL, EASY, NORMAL, HARD
+defaultDifficulty = "NORMAL"
+#Set to true if the difficulty for new world's should be locked to the specific default. This cannot be unlocked by players without external tools! Probably a bad idea. I don't recommend. Why am I adding this option?
+lockDifficulty = false
+#Resource pack IDs to have enabled by default on the first run.
+defaultResourcePacks = ["mod/punchy:resourcepacks/punchy", "file/Modded Swords x Punchy- 1.20.1 - 1.21.1 v1.5.2.zip", "vanilla", "generated/fragmentum_layer", "mod_resources", "moonlight:merged_pack", "insanesurvivaloverhaul:disable_stone_tools_rp", "insanesurvivaloverhaul:fix_selected_slot_highlight", "insanesurvivaloverhaul:divine_fragment_rp", "insanesurvivaloverhaul:equipment_forging_rp", "file/Brush & Juice.zip", "file/Fancy Crops v1.3.zip", "file/§lColourful Containers§8.zip", "file/VanillaTweaks_r980998_MC1.21.x.zip", "spelunkery:better_vanilla_gems", "file/Os' Colorful Grasses (Tall).zip", "file/Enhanced Flower Pots V1-9.zip", "file/Fine Armoury v1.8.zip", "scholar:chiseled_bookshelf_colored_books", "scholar:colored_books", "file/Fire_Rekindled.zip", "file/SHC Enhanced Fire.zip", "file/Dev's Better Bubbles.zip", "file/Sparkles_v1.1.12.zip", "vanillabackport:freshly_animated", "vanillabackport:backported_ost", "file/slightly-improved-font-1.1.6.zip", "file/Icons v.1.14.zip", "file/mod-descriptions-v12.0.zip"]
