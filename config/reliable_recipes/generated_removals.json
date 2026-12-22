@@ -1,0 +1,10 @@
+[
+  {
+    "action": "remove_recipe",
+    "id": [
+      "hybrid_aquatic:trident",
+      "friendsandfoes:trident",
+      "progressivebosses:trident"
+    ]
+  }
+]
