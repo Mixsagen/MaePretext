@@ -1,0 +1,195 @@
+3D Area Effect Clouds
+Accelerated Decay
+Aggro Fix
+All The Leaks
+Allurement
+Almanac
+AlmostUnified
+Alternate Current
+Amendments
+Architectury
+AttributeFix
+Balm
+Better Advancements
+Better Archeology
+Better Tridents
+BetterF3
+Biome Spawn Point
+Bits and Balance
+Blueprint
+Boatload
+Bookshelf
+Bountiful
+Catalogue
+Caverns & Chasms
+Cherished Worlds
+Clean Tooltips
+Client Tweaks
+Cloth Config v15 API
+Collective
+Companion
+Concurrent Chunk Management Engine
+Cool Rain
+CoroUtil
+Creeper Overhaul
+Cristel Lib
+Cupboard mod
+Curios API
+Cut Through
+Darker Depths
+Death Finder
+Debugify
+Default Options
+Diversity
+Dungeons and Taverns
+Dungeons and Taverns Ancient City Overhaul
+Dungeons and Taverns Ocean Monument Replacement
+Dungeons and Taverns Stronghold Overhaul
+Dungeons and Taverns Woodland Mansion Replacement
+Dynamic Crosshair
+Dynamic FPS
+Dynamic Sound Culling
+Dynamic Villager Trades
+EMI
+EMI Enchanting
+EMIDiscovery
+EMIffect
+Easel Does It
+Enchanting Infuser
+Enhanced AI
+Entity Pin Cushions
+EntityCulling
+Etched
+Experimentalist
+Faewulf's Lib
+FancyToasts
+Farmer's Delight
+Ferrite Core
+Friends&Foes
+Functional Storage
+Fzzy Config
+GeckoLib 4
+Highlighter
+Horseman
+Iceberg
+Illager Invasion
+ImmediatelyFast
+Immersive Gateways
+Immersive Overlays
+ImmersiveUI
+InControl
+Incendium
+Insane's Explosion Overhaul
+Insane's Survival Overhaul
+InsaneLib
+Item Descriptions
+Jade
+Jade Addons
+Joy of Painting
+Just Enough Breeding
+Just Enough Items
+Kambrik
+Kiwi Library
+LambDynamicLights
+LetMeDespawn
+LibJF
+Lithium
+Living Horizons
+Load My F***ing Tags
+MRU
+Map Atlases
+MaxHealthFix
+Minecart Trains Fork
+Minecraft Cursor
+Mobs Properties Randomness
+Model Gap Fix
+ModernFix
+Moonlight Lib
+More Culling
+More Darkness
+Mouse Tweaks
+Multi Mine
+MultiplayerBosses
+My Nether's Delight
+Naturally Trimmed
+NetherPortalFix
+Netherite Tweaks
+NewVisualKeybing
+NotEnoughAnimations
+Nullscape
+Observable
+OctoLib
+Overflowing Bars
+PacketFixer
+Particle Rain
+Peak Stamina
+Pick Up Notifier
+Piglin Proliferation
+Placebo
+Platform
+Polymorph
+Presence Footsteps (NeoForge)
+PrickleMC
+Progressive Bosses
+Punchy
+Puzzles Lib
+Quark
+QuickStack
+Reese's Sodium Options
+Reliable EMI
+Reliable Recipes
+Reliable Remover
+Resource Pack Options
+Resourceful Lib
+Resourcefulconfig
+RevampedWolf
+Scholar
+Shield Expansion
+Simple Backups
+Simple Death Improvements
+Simple Voice Chat
+Sleep Tight
+Snow Under Trees
+Sodium
+Sodium Extra
+Sound Physics Remastered
+Sounds
+Spelunkery
+Spice of Life: Valheim Reforged
+Spyglass Improvements
+Stardew Fishing
+Stormie's Spiders
+StreamsReflowing
+Structure Layout Optimizer
+Structurify
+Stuff Ain't Cheap
+Stylish Effects
+Supplementaries
+Titanium
+Toast Control
+Towns and Towers
+TrashSlot
+TrimsEffects
+Universal Sawmill
+Unusual End
+Useful Luck
+Useful Spyglass
+VanillaBackport
+Vehicle Upgrade
+Villager Comfort Continued
+Voice Messages
+What Are They Up To
+World Play Time
+World Start Commands and Global Configs
+YUNG's API
+YUNG's Better Dungeons
+YUNG's Better End Island
+YUNG's Better Mineshafts
+YUNG's Better Nether Fortresses
+YetAnotherConfigLib
+Zeta
+caveore mod
+e4mc
+kotlinforforge-5.13.0-all
+mezz_config-1.21.1-neoforge-0.7.1-standalone
+spark
