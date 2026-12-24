@@ -55,7 +55,7 @@ The world is sparse and a little dead. You start with little, survive a demandin
 ## Credits
 
 
-This pack is a collection of other people's work. Every mod, datapack and resource pack belongs to its author and is used under its own license. Full lists are on the Dependencies and Permissions pages.
+This pack is a collection of other people's work. Every mod, datapack and resource pack belongs to its author and is used under its own license.
 
 
 Vanilla Tweaks: https://vanillatweaks.net/
